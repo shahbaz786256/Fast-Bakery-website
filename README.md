@@ -43,17 +43,21 @@ Students, families and office workers in the area who want to see what the baker
 
 ## 📁 Project Structure
 
-```
-fast-bakery-website/
-├── index.html
-├── products.html
-├── about.html
-├── contact.html
-├── css/
-│   └── style.css
+```text
+Website/
+│
+├── CSS/
+│   └── (Stylesheet files)
+│
 ├── images/
-│   └── (logo and product photos)
-└── README.md
+│   └── (Website images and other visual assets)
+│
+├── index.html       # Home page
+├── about.html       # About page
+├── menu.html        # Menu page
+├── contact.html     # Contact page
+│
+└── README.md        # Project documentation
 ```
 
 ## 👥 Group Members
@@ -61,7 +65,7 @@ fast-bakery-website/
 | Name | Roll Number | Contribution |
 |------|-------------|--------------|
 | Shahbaz Khuram| 26F-0715 | Home page, About page, shared footer, READ ME |
-| Baseer Ahmad | 26F-0 | Products , Conatact pages and Form|
+| Baseer Ahmad | 26F-0682 | Products , Conatact pages and Form|
 
 
 ## 📝 Note
